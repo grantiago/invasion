@@ -15,7 +15,7 @@
                 "address": "700 W Cunningham Pl, Boise, ID",
                 "phone": "208-345-4907",
                 "units": 93,
-                "category": "Boise City Section-8",
+                "category": "Public Housing",
                 "notes": "BCACHA Public Housing"
             }
         },
@@ -33,7 +33,7 @@
                 "address": "1555 W Franklin Rd, Boise, ID",
                 "phone": "208-345-4907",
                 "units": 67,
-                "category": "Boise City Section-8",
+                "category": "Public Housing",
                 "notes": "BCACHA Public Housing"
             }
         },
@@ -51,7 +51,7 @@
                 "address": "675 S 13th St, Boise, ID",
                 "phone": "208-345-4907",
                 "units": 45,
-                "category": "Boise City Section-8",
+                "category": "Public Housing",
                 "notes": "BCACHA Public Housing"
             }
         },
@@ -69,7 +69,7 @@
                 "address": "1001 S Orchard St, Boise, ID",
                 "phone": "208-345-4907",
                 "units": 0,
-                "category": "Boise City Section-8",
+                "category": "Public Housing",
                 "notes": "Main office"
             }
         },
@@ -87,7 +87,7 @@
                 "address": "565 W Myrtle St, Boise, ID",
                 "phone": "208-331-4700",
                 "units": 0,
-                "category": "Boise City Section-8",
+                "category": "Public Housing",
                 "notes": "Idaho Housing and Finance Association"
             }
         },
@@ -105,7 +105,7 @@
                 "address": "514 S 12th Street, Boise, ID",
                 "phone": "208-514-1602",
                 "units": 41,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -123,7 +123,7 @@
                 "address": "3400 N 34th St, Boise, ID",
                 "phone": "208-343-6438",
                 "units": 30,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -141,7 +141,7 @@
                 "address": "217 Ruby Street, Boise, ID",
                 "phone": "208-343-5583",
                 "units": 16,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -159,7 +159,7 @@
                 "address": "330 E Bannock St, Boise, ID",
                 "phone": "208-344-3770",
                 "units": 65,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -177,7 +177,7 @@
                 "address": "5306 W State Street, Boise, ID",
                 "phone": "208-853-1786",
                 "units": 24,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -195,7 +195,7 @@
                 "address": "661 S Curtis St, Boise, ID",
                 "phone": "208-344-2164",
                 "units": 39,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -213,7 +213,7 @@
                 "address": "3390 Collister Dr, Boise, ID",
                 "phone": "208-342-3163",
                 "units": 15,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -231,7 +231,7 @@
                 "address": "1755 N Linda Vista Ln, Boise, ID",
                 "phone": "208-319-0780",
                 "units": 50,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -249,7 +249,7 @@
                 "address": "4929 W Franklin Rd, Boise, ID",
                 "phone": "208-336-0086",
                 "units": 40,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -267,7 +267,7 @@
                 "address": "693 E Old Saybrook Ln, Boise, ID",
                 "phone": "208-342-2930",
                 "units": 47,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -285,7 +285,7 @@
                 "address": "2260 Harrison Blvd, Boise, ID",
                 "phone": "208-342-4716",
                 "units": 36,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -303,7 +303,7 @@
                 "address": "928 W Main St, Boise, ID",
                 "phone": "208-345-3221",
                 "units": 39,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -321,7 +321,7 @@
                 "address": "3360 N Collister Dr, Boise, ID",
                 "phone": "208-342-3163",
                 "units": 100,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -339,7 +339,7 @@
                 "address": "280 W Boise Avenue, Boise, ID",
                 "phone": "208-383-9385",
                 "units": 25,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -357,7 +357,7 @@
                 "address": "2403 S Orchard St, Boise, ID",
                 "phone": "208-342-1829",
                 "units": 40,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -375,7 +375,7 @@
                 "address": "4683 Wylie Lane, Boise, ID",
                 "phone": "208-344-5824",
                 "units": 40,
-                "category": "Private Section-8",
+                "category": "Assisted Housing (Private)",
                 "notes": "Project-based assisted / accepts vouchers"
             }
         },
@@ -393,7 +393,7 @@
                 "address": "575 S 13th St, Boise, ID",
                 "phone": "208-389-9840",
                 "units": 250,
-                "category": "Flop Houses",
+                "category": "Shelters",
                 "notes": "Boise Rescue Mission - men"
             }
         },
@@ -411,7 +411,7 @@
                 "address": "1404 W Jefferson St, Boise, ID",
                 "phone": "208-368-9901",
                 "units": 150,
-                "category": "Flop Houses",
+                "category": "Shelters",
                 "notes": "Boise Rescue Mission - women & children"
             }
         },
@@ -429,7 +429,7 @@
                 "address": "4306 W State St, Boise, ID",
                 "phone": "208-343-2630",
                 "units": 180,
-                "category": "Flop Houses",
+                "category": "Shelters",
                 "notes": "24-hour emergency shelter"
             }
         },
@@ -447,7 +447,7 @@
                 "address": "525 S Americana Blvd, Boise, ID",
                 "phone": "208-426-0039",
                 "units": 0,
-                "category": "Flop Houses",
+                "category": "Shelters",
                 "notes": "Day shelter"
             }
         },
@@ -465,7 +465,7 @@
                 "address": "7221 Poplar St, Boise, ID",
                 "phone": "208-322-2308",
                 "units": 15,
-                "category": "Flop Houses",
+                "category": "Shelters",
                 "notes": "Youth 9-17"
             }
         },
@@ -483,7 +483,7 @@
                 "address": "575 S 13th St, Boise, ID",
                 "phone": "208-389-9840",
                 "units": 0,
-                "category": "Soup Kitchens",
+                "category": "Meal Programs",
                 "notes": "Daily meals"
             }
         },
@@ -501,7 +501,7 @@
                 "address": "1404 W Jefferson St, Boise, ID",
                 "phone": "208-368-9901",
                 "units": 0,
-                "category": "Soup Kitchens",
+                "category": "Meal Programs",
                 "notes": "Meals"
             }
         },
@@ -519,7 +519,7 @@
                 "address": "525 S Americana Blvd, Boise, ID",
                 "phone": "208-426-0039",
                 "units": 0,
-                "category": "Soup Kitchens",
+                "category": "Meal Programs",
                 "notes": "Breakfast & lunch"
             }
         },
@@ -537,7 +537,7 @@
                 "address": "707 W Fort St, Boise, ID",
                 "phone": "208-344-3011",
                 "units": 0,
-                "category": "Soup Kitchens",
+                "category": "Meal Programs",
                 "notes": "Tuesday community meal"
             }
         },
@@ -555,7 +555,7 @@
                 "address": "950 W State St, Boise, ID",
                 "phone": "208-345-3441",
                 "units": 0,
-                "category": "Soup Kitchens",
+                "category": "Meal Programs",
                 "notes": "Meals & pantry"
             }
         },
@@ -573,7 +573,7 @@
                 "address": "7285 W Franklin Road, Boise, ID",
                 "phone": "208-344-1792",
                 "units": 0,
-                "category": "NGO HQ",
+                "category": "Refugee & Immigrant Services",
                 "notes": "Refugee resettlement agency"
             }
         },
@@ -591,7 +591,7 @@
                 "address": "3501 W Elder St, Boise, ID",
                 "phone": "208-338-0033",
                 "units": 0,
-                "category": "NGO HQ",
+                "category": "Refugee & Immigrant Services",
                 "notes": "Resettlement + state refugee office"
             }
         },
@@ -609,7 +609,7 @@
                 "address": "4444 W Taft St, Boise, ID",
                 "phone": "208-859-8563",
                 "units": 0,
-                "category": "NGO HQ",
+                "category": "Refugee & Immigrant Services",
                 "notes": "Mobilizes churches for refugee support"
             }
         },
@@ -627,7 +627,7 @@
                 "address": "7201 W Franklin Rd, Boise, ID",
                 "phone": "208-345-6031",
                 "units": 0,
-                "category": "NGO HQ",
+                "category": "Refugee & Immigrant Services",
                 "notes": "Immigration legal services"
             }
         },
@@ -645,7 +645,7 @@
                 "address": "717 N 11th St, Boise, ID",
                 "phone": "208-343-7511",
                 "units": 0,
-                "category": "Misguided Faith",
+                "category": "Churches",
                 "notes": "Refugee assistance program, welcome signs"
             }
         },
@@ -663,7 +663,7 @@
                 "address": "123 Auto Drive, Boise, ID",
                 "phone": "208-321-7440",
                 "units": 0,
-                "category": "Misguided Faith",
+                "category": "Churches",
                 "notes": "Swahili/French services, African Fellowship"
             }
         },
@@ -681,7 +681,7 @@
                 "address": "501 N Curtis Rd, Boise, ID",
                 "phone": "",
                 "units": 0,
-                "category": "Misguided Faith",
+                "category": "Churches",
                 "notes": "Kinyarwanda services for Congolese/Rwandan refugees"
             }
         },
@@ -699,7 +699,7 @@
                 "address": "8525 W Ustick Rd, Boise, ID",
                 "phone": "",
                 "units": 0,
-                "category": "Misguided Faith",
+                "category": "Churches",
                 "notes": "Refugee community garden"
             }
         },
@@ -717,7 +717,7 @@
                 "address": "1520 N 12th St, Boise, ID",
                 "phone": "208-336-9872",
                 "units": 0,
-                "category": "Misguided Faith",
+                "category": "Churches",
                 "notes": "Welcome signs, refugee support"
             }
         },
@@ -735,7 +735,7 @@
                 "address": "2823 N Cole Rd, Boise, ID",
                 "phone": "",
                 "units": 0,
-                "category": "Misguided Faith",
+                "category": "Churches",
                 "notes": "Proposed housing for at-risk men"
             }
         },
@@ -753,7 +753,7 @@
                 "address": "Boise, ID",
                 "phone": "",
                 "units": 0,
-                "category": "Misguided Faith",
+                "category": "Churches",
                 "notes": "Refugee ministry (approx)"
             }
         },
@@ -771,7 +771,7 @@
                 "address": "514 S 12th St, Boise, ID",
                 "phone": "208-514-1602",
                 "units": 41,
-                "category": "NGO Section-8",
+                "category": "Assisted Housing (Nonprofit)",
                 "notes": "Nonprofit-managed senior housing, Section 202 / LIHTC, 41 assisted units"
             }
         },
@@ -789,7 +789,7 @@
                 "address": "3115 N Sycamore Dr, Boise, ID",
                 "phone": "208-649-1528",
                 "units": 53,
-                "category": "NGO Section-8",
+                "category": "Assisted Housing (Nonprofit)",
                 "notes": "LEAP Housing senior affordable (55+), former nursing home, phase 1 open 2026"
             }
         },
@@ -807,7 +807,7 @@
                 "address": "W Taft St near 36th, Boise, ID",
                 "phone": "",
                 "units": 2,
-                "category": "NGO Section-8",
+                "category": "Assisted Housing (Nonprofit)",
                 "notes": "2 homes on church land leased to LEAP for 30% AMI households"
             }
         },
@@ -824,7 +824,7 @@
                 "name": "Women's & Children's Alliance",
                 "address": "720 W Washington St, Boise, ID",
                 "units": 50,
-                "category": "Flop Houses",
+                "category": "Shelters",
                 "notes": "Domestic violence focus. ~50 beds.",
                 "phone": ""
             }
@@ -842,7 +842,7 @@
                 "name": "Feeding Our Friends",
                 "address": "Ann Morrison Park, Boise, ID",
                 "units": 0,
-                "category": "Soup Kitchens",
+                "category": "Meal Programs",
                 "notes": "Saturdays ~4-5pm",
                 "phone": ""
             }
@@ -860,7 +860,7 @@
                 "name": "Oasis Seventh Day Adventist Church",
                 "address": "501 N Curtis Rd, Boise, ID",
                 "units": 0,
-                "category": "Misguided Faith",
+                "category": "Churches",
                 "notes": "Serves Congolese/Rwandan refugees; Kinyarwanda services.",
                 "phone": ""
             }
@@ -878,7 +878,7 @@
                 "name": "Vineyard Boise",
                 "address": "4950 N Bradley St, Garden City, ID",
                 "units": 0,
-                "category": "Misguided Faith",
+                "category": "Churches",
                 "notes": "Serves Burmese/Karen refugees with translated services.",
                 "phone": ""
             }
@@ -896,7 +896,7 @@
                 "name": "Whitney United Methodist Church",
                 "address": "3315 W Overland Rd, Boise, ID",
                 "units": 0,
-                "category": "Misguided Faith",
+                "category": "Churches",
                 "notes": "Saturday sack lunches and monthly community dinner.",
                 "phone": ""
             }
@@ -914,7 +914,7 @@
                 "name": "TANTA Inc",
                 "address": "413 W Idaho St Ste 302, Boise, ID",
                 "units": 0,
-                "category": "NGO HQ",
+                "category": "Refugee & Immigrant Services",
                 "notes": "Supports wellbeing, safety, and self-sufficiency of refugee/immigrant women and girls. Youth mentoring with IOR. Founded 2022 by Rama Deen. HHS subgrant $324k (2024).",
                 "phone": ""
             }
@@ -932,7 +932,7 @@
                 "name": "Ukrainian Welcome Center",
                 "address": "3904 E Flamingo Ave Ste 200, Nampa, ID",
                 "units": 0,
-                "category": "NGO HQ",
+                "category": "Refugee & Immigrant Services",
                 "notes": "Served Ukrainian arrivals 2022\u20132025. Physical doors closed Sept 2025 due to reduced demand. HHS subgrant $130k (2023). Listed Boise address was 3221 S Heritage Ave.",
                 "phone": ""
             }
@@ -942,7 +942,7 @@
             "properties": {
                 "name": "Islamic Center of Boise",
                 "address": "3077 N Christine St, Boise, ID 83704",
-                "category": "Mosque",
+                "category": "Mosques",
                 "notes": "Largest and most established Sunni mosque in Boise. Website: boisemuslims.org. Phone: (208) 429-1866."
             },
             "geometry": {
@@ -958,7 +958,7 @@
             "properties": {
                 "name": "Imam Al Mahdi Islamic Center",
                 "address": "4243 N Cloverdale Rd, Boise, ID 83713",
-                "category": "Mosque",
+                "category": "Mosques",
                 "notes": "Shia (Jafari) Islamic center. Phone: (208) 598-0117."
             },
             "geometry": {
@@ -974,7 +974,7 @@
             "properties": {
                 "name": "Imam Hussain Islamic Center",
                 "address": "348 N Orchard St, Boise, ID 83706",
-                "category": "Mosque",
+                "category": "Mosques",
                 "notes": "Shia (Jafari) Islamic center established around 2015. Phone: (208) 353-8880."
             },
             "geometry": {
@@ -990,7 +990,7 @@
             "properties": {
                 "name": "Islamic Community of Bosniaks in Boise",
                 "address": "6250 S Cloverdale Rd, Boise, ID 83709",
-                "category": "Mosque",
+                "category": "Mosques",
                 "notes": "Sunni mosque serving the Bosniak community. Founded 2009. Phone: (208) 258-9406."
             },
             "geometry": {
@@ -1006,7 +1006,7 @@
             "properties": {
                 "name": "Islamic Society of Idaho - Abu Bakr Mosque",
                 "address": "5813 W Franklin Rd, Boise, ID 83709",
-                "category": "Mosque",
+                "category": "Mosques",
                 "notes": "Sunni mosque. Phone: (208) 810-8353."
             },
             "geometry": {

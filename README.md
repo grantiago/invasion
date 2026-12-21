@@ -1,19 +1,22 @@
-# Boise Invasion Map
+# Boise Community Resources Map
 
-Interactive Leaflet map of Section 8 / public housing, NGO housing, homeless shelters, soup kitchens, refugee-serving organizations, and recent Ada County crime in the Boise area.
+Interactive Leaflet map of public and assisted housing, shelters, meal programs, refugee and immigrant services, and places of worship in the Boise area, with an optional Ada County crime overlay.
+
+## Files
+
+- `index.html` – the map (static; runs on Vercel or any static host)
+- `boise_resources.geojson` – the single data source for all resource points. Edit this to add or change locations.
+- `crime.php` – legacy PHP proxy for the crime data, no longer used by `index.html`
+
+## Adding a category
+
+Add the feature(s) to `boise_resources.geojson` with a `category` property, then add a matching entry to the `CATEGORIES` array at the top of the script in `index.html` (name, layer-control group, color, and whether to total by `units` or by `count`). The layer control, legend and sidebar are all built from that array.
 
 ## Features
 
-- Grouped layer control for housing types (Boise City, Private, NGO), shelters, soup kitchens, NGO HQs, and churches
+- Grouped layer control: Housing, Services, Places of Worship, Crime
 - Marker size scales with number of units or beds
-- Collapsible sidebar with unit/bed totals and click-to-zoom list
-- Three base layers: OpenStreetMap, Esri Imagery, Esri Topo
-- Recent crime overlay (violent / property / other) as semi-transparent density circles
-- Crime data loaded live via PHP proxy with 6-hour file cache
+- Collapsible sidebar with totals and click-to-zoom list
+- Base layers: OpenStreetMap, Esri Imagery, Esri Topo
+- Crime overlay (violent / property / other), off by default, fetched directly from the Ada County CrimeMapper ArcGIS service and cached in the browser session for 30 minutes
 - Mobile-friendly layout (map on top, sidebar below)
-- Standalone HTML with embedded housing data; crime fetched at runtime
-- Popups with address, units/beds, and notes
-- Ready to drop on any LNMP host with write access for the crime cache
-- Made with Grok
-
-</www/rivers/dev/maps/boise_invasion/>
