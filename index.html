@@ -88,6 +88,11 @@
         margin-right: 5px;
         vertical-align: middle;
       }
+      /* Keep the layer control inside the map and scroll if it's taller */
+      .leaflet-control-layers-list {
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+      }
       .leaflet-popup-content {
         font-size: 13.5px;
         line-height: 1.4;
@@ -254,9 +259,19 @@
       });
       groupedOverlays["Crime (Ada County, latest 500)"] = { ...crimeLayers };
 
-      L.control
+      const layerControl = L.control
         .groupedLayers(baseMaps, groupedOverlays, { collapsed: isMobile })
         .addTo(map);
+
+      // Cap the control's height to the map so it scrolls instead of running off the bottom.
+      // Stop wheel/touch scrolling inside it from panning or zooming the map.
+      const layerControlEl = layerControl.getContainer();
+      L.DomEvent.disableScrollPropagation(layerControlEl);
+      function fitLayerControl() {
+        const list = layerControlEl.querySelector(".leaflet-control-layers-list");
+        if (list) list.style.maxHeight = Math.max(120, map.getSize().y - 40) + "px";
+      }
+      fitLayerControl();
 
       // ---- Resources: loaded from boise_resources.geojson ----
       const markerByName = {};
@@ -454,8 +469,12 @@
         })
         .catch((err) => console.warn("Crime data failed to load", err));
 
-      setTimeout(() => map.invalidateSize(), 200);
-      window.addEventListener("resize", () => map.invalidateSize());
+      function onResize() {
+        map.invalidateSize();
+        fitLayerControl();
+      }
+      setTimeout(onResize, 200);
+      window.addEventListener("resize", onResize);
     </script>
   </body>
 </html>
