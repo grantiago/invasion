@@ -1,941 +1,1021 @@
 {
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.1962172,
-          43.6218576
-        ]
-      },
-      "properties": {
-        "name": "Capitol Plaza",
-        "address": "700 W Cunningham Pl, Boise, ID",
-        "phone": "208-345-4907",
-        "units": 93,
-        "category": "Boise City Section-8",
-        "notes": "BCACHA Public Housing"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.335477,
-          43.6048945
-        ]
-      },
-      "properties": {
-        "name": "Franklin Plaza",
-        "address": "1555 W Franklin Rd, Boise, ID",
-        "phone": "208-345-4907",
-        "units": 67,
-        "category": "Boise City Section-8",
-        "notes": "BCACHA Public Housing"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2162295,
-          43.6149378
-        ]
-      },
-      "properties": {
-        "name": "Shoreline Plaza",
-        "address": "675 S 13th St, Boise, ID",
-        "phone": "208-345-4907",
-        "units": 45,
-        "category": "Boise City Section-8",
-        "notes": "BCACHA Public Housing"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2440974,
-          43.595057
-        ]
-      },
-      "properties": {
-        "name": "BCACHA Office",
-        "address": "1001 S Orchard St, Boise, ID",
-        "phone": "208-345-4907",
-        "units": 0,
-        "category": "Boise City Section-8",
-        "notes": "Main office"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2039134,
-          43.6104183
-        ]
-      },
-      "properties": {
-        "name": "IHFA",
-        "address": "565 W Myrtle St, Boise, ID",
-        "phone": "208-331-4700",
-        "units": 0,
-        "category": "Boise City Section-8",
-        "notes": "Idaho Housing and Finance Association"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2132639,
-          43.6142879
-        ]
-      },
-      "properties": {
-        "name": "12th & River Senior",
-        "address": "514 S 12th Street, Boise, ID",
-        "phone": "208-514-1602",
-        "units": 41,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2306387,
-          43.6508597
-        ]
-      },
-      "properties": {
-        "name": "Apple Point Apartments",
-        "address": "3400 N 34th St, Boise, ID",
-        "phone": "208-343-6438",
-        "units": 30,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2171195,
-          43.6020785
-        ]
-      },
-      "properties": {
-        "name": "ARC Living Resident Home",
-        "address": "217 Ruby Street, Boise, ID",
-        "phone": "208-343-5583",
-        "units": 16,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.1907221,
-          43.6117358
-        ]
-      },
-      "properties": {
-        "name": "Bannock Arms",
-        "address": "330 E Bannock St, Boise, ID",
-        "phone": "208-344-3770",
-        "units": 65,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2545598,
-          43.6541915
-        ]
-      },
-      "properties": {
-        "name": "Barton Apartments",
-        "address": "5306 W State Street, Boise, ID",
-        "phone": "208-853-1786",
-        "units": 24,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2533193,
-          43.624624
-        ]
-      },
-      "properties": {
-        "name": "Centennial Manor",
-        "address": "661 S Curtis St, Boise, ID",
-        "phone": "208-344-2164",
-        "units": 39,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2468896,
-          43.65161
-        ]
-      },
-      "properties": {
-        "name": "Cottage at Boise",
-        "address": "3390 Collister Dr, Boise, ID",
-        "phone": "208-342-3163",
-        "units": 15,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.3026133,
-          43.6206605
-        ]
-      },
-      "properties": {
-        "name": "Dogwood Plaza",
-        "address": "1755 N Linda Vista Ln, Boise, ID",
-        "phone": "208-319-0780",
-        "units": 50,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2423671,
-          43.6018439
-        ]
-      },
-      "properties": {
-        "name": "Franklin Grove",
-        "address": "4929 W Franklin Rd, Boise, ID",
-        "phone": "208-336-0086",
-        "units": 40,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.1748018,
-          43.5746764
-        ]
-      },
-      "properties": {
-        "name": "Greenbriar",
-        "address": "693 E Old Saybrook Ln, Boise, ID",
-        "phone": "208-342-2930",
-        "units": 47,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2078975,
-          43.6396582
-        ]
-      },
-      "properties": {
-        "name": "Harrison Hills",
-        "address": "2260 Harrison Blvd, Boise, ID",
-        "phone": "208-342-4716",
-        "units": 36,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2053976,
-          43.6169276
-        ]
-      },
-      "properties": {
-        "name": "Idanha Apartments",
-        "address": "928 W Main St, Boise, ID",
-        "phone": "208-345-3221",
-        "units": 39,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.247315,
-          43.650752
-        ]
-      },
-      "properties": {
-        "name": "Samaritan Village",
-        "address": "3360 N Collister Dr, Boise, ID",
-        "phone": "208-342-3163",
-        "units": 100,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.1842986,
-          43.5879131
-        ]
-      },
-      "properties": {
-        "name": "Treehouse Apartments",
-        "address": "280 W Boise Avenue, Boise, ID",
-        "phone": "208-383-9385",
-        "units": 25,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2443014,
-          43.5806628
-        ]
-      },
-      "properties": {
-        "name": "Wildwood",
-        "address": "2403 S Orchard St, Boise, ID",
-        "phone": "208-342-1829",
-        "units": 40,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2467197,
-          43.6472875
-        ]
-      },
-      "properties": {
-        "name": "Wylie Street Station",
-        "address": "4683 Wylie Lane, Boise, ID",
-        "phone": "208-344-5824",
-        "units": 40,
-        "category": "Private Section-8",
-        "notes": "Project-based assisted / accepts vouchers"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2141654,
-          43.6155713
-        ]
-      },
-      "properties": {
-        "name": "River of Life Men's Shelter",
-        "address": "575 S 13th St, Boise, ID",
-        "phone": "208-389-9840",
-        "units": 250,
-        "category": "Flop Houses",
-        "notes": "Boise Rescue Mission - men"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2083365,
-          43.6218832
-        ]
-      },
-      "properties": {
-        "name": "City Light Home for Women & Children",
-        "address": "1404 W Jefferson St, Boise, ID",
-        "phone": "208-368-9901",
-        "units": 150,
-        "category": "Flop Houses",
-        "notes": "Boise Rescue Mission - women & children"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2420063,
-          43.645331
-        ]
-      },
-      "properties": {
-        "name": "Interfaith Sanctuary",
-        "address": "4306 W State St, Boise, ID",
-        "phone": "208-343-2630",
-        "units": 180,
-        "category": "Flop Houses",
-        "notes": "24-hour emergency shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2161203,
-          43.6183757
-        ]
-      },
-      "properties": {
-        "name": "Corpus Commons",
-        "address": "525 S Americana Blvd, Boise, ID",
-        "phone": "208-426-0039",
-        "units": 0,
-        "category": "Flop Houses",
-        "notes": "Day shelter"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2725518,
-          43.6230028
-        ]
-      },
-      "properties": {
-        "name": "Hays House for Youth",
-        "address": "7221 Poplar St, Boise, ID",
-        "phone": "208-322-2308",
-        "units": 15,
-        "category": "Flop Houses",
-        "notes": "Youth 9-17"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2141654,
-          43.6155713
-        ]
-      },
-      "properties": {
-        "name": "River of Life Meals",
-        "address": "575 S 13th St, Boise, ID",
-        "phone": "208-389-9840",
-        "units": 0,
-        "category": "Soup Kitchens",
-        "notes": "Daily meals"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2083365,
-          43.6218832
-        ]
-      },
-      "properties": {
-        "name": "City Light Meals",
-        "address": "1404 W Jefferson St, Boise, ID",
-        "phone": "208-368-9901",
-        "units": 0,
-        "category": "Soup Kitchens",
-        "notes": "Meals"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2161203,
-          43.6183757
-        ]
-      },
-      "properties": {
-        "name": "Corpus Commons Meals",
-        "address": "525 S Americana Blvd, Boise, ID",
-        "phone": "208-426-0039",
-        "units": 0,
-        "category": "Soup Kitchens",
-        "notes": "Breakfast & lunch"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.1973487,
-          43.621211
-        ]
-      },
-      "properties": {
-        "name": "Immanuel Lutheran Meal",
-        "address": "707 W Fort St, Boise, ID",
-        "phone": "208-344-3011",
-        "units": 0,
-        "category": "Soup Kitchens",
-        "notes": "Tuesday community meal"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2020798,
-          43.6198413
-        ]
-      },
-      "properties": {
-        "name": "First Presbyterian / Friendship Food",
-        "address": "950 W State St, Boise, ID",
-        "phone": "208-345-3441",
-        "units": 0,
-        "category": "Soup Kitchens",
-        "notes": "Meals & pantry"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2721191,
-          43.6030522
-        ]
-      },
-      "properties": {
-        "name": "International Rescue Committee (IRC) Boise",
-        "address": "7285 W Franklin Road, Boise, ID",
-        "phone": "208-344-1792",
-        "units": 0,
-        "category": "NGO HQ",
-        "notes": "Refugee resettlement agency"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2240703,
-          43.5731095
-        ]
-      },
-      "properties": {
-        "name": "Agency for New Americans / Idaho Office for Refugees",
-        "address": "3501 W Elder St, Boise, ID",
-        "phone": "208-338-0033",
-        "units": 0,
-        "category": "NGO HQ",
-        "notes": "Resettlement + state refugee office"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2444073,
-          43.6482054
-        ]
-      },
-      "properties": {
-        "name": "Glocal Community Partners",
-        "address": "4444 W Taft St, Boise, ID",
-        "phone": "208-859-8563",
-        "units": 0,
-        "category": "NGO HQ",
-        "notes": "Mobilizes churches for refugee support"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.271374,
-          43.6040116
-        ]
-      },
-      "properties": {
-        "name": "Catholic Charities of Idaho",
-        "address": "7201 W Franklin Rd, Boise, ID",
-        "phone": "208-345-6031",
-        "units": 0,
-        "category": "NGO HQ",
-        "notes": "Immigration legal services"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2028652,
-          43.6227128
-        ]
-      },
-      "properties": {
-        "name": "Cathedral of the Rockies / First UMC",
-        "address": "717 N 11th St, Boise, ID",
-        "phone": "208-343-7511",
-        "units": 0,
-        "category": "Misguided Faith",
-        "notes": "Refugee assistance program, welcome signs"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2764042,
-          43.6031401
-        ]
-      },
-      "properties": {
-        "name": "Calvary Chapel Boise",
-        "address": "123 Auto Drive, Boise, ID",
-        "phone": "208-321-7440",
-        "units": 0,
-        "category": "Misguided Faith",
-        "notes": "Swahili/French services, African Fellowship"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2540433,
-          43.6095639
-        ]
-      },
-      "properties": {
-        "name": "Oasis Seventh Day Adventist",
-        "address": "501 N Curtis Rd, Boise, ID",
-        "phone": "",
-        "units": 0,
-        "category": "Misguided Faith",
-        "notes": "Kinyarwanda services for Congolese/Rwandan refugees"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2889815,
-          43.6327159
-        ]
-      },
-      "properties": {
-        "name": "Hillview United Methodist",
-        "address": "8525 W Ustick Rd, Boise, ID",
-        "phone": "",
-        "units": 0,
-        "category": "Misguided Faith",
-        "notes": "Refugee community garden"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2019755,
-          43.6299905
-        ]
-      },
-      "properties": {
-        "name": "Hyde Park Mennonite Fellowship",
-        "address": "1520 N 12th St, Boise, ID",
-        "phone": "208-336-9872",
-        "units": 0,
-        "category": "Misguided Faith",
-        "notes": "Welcome signs, refugee support"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.274997,
-          43.6306795
-        ]
-      },
-      "properties": {
-        "name": "Mountain View Church of the Brethren",
-        "address": "2823 N Cole Rd, Boise, ID",
-        "phone": "",
-        "units": 0,
-        "category": "Misguided Faith",
-        "notes": "Proposed housing for at-risk men"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.1946012,
-          43.6078846
-        ]
-      },
-      "properties": {
-        "name": "Discovery Church",
-        "address": "Boise, ID",
-        "phone": "",
-        "units": 0,
-        "category": "Misguided Faith",
-        "notes": "Refugee ministry (approx)"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2005,
-          43.6128
-        ]
-      },
-      "properties": {
-        "name": "12th & River Senior (Mercy Housing)",
-        "address": "514 S 12th St, Boise, ID",
-        "phone": "208-514-1602",
-        "units": 41,
-        "category": "NGO Section-8",
-        "notes": "Nonprofit-managed senior housing, Section 202 / LIHTC, 41 assisted units"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.241,
-          43.648
-        ]
-      },
-      "properties": {
-        "name": "Sycamore Commons (LEAP Housing)",
-        "address": "3115 N Sycamore Dr, Boise, ID",
-        "phone": "208-649-1528",
-        "units": 53,
-        "category": "NGO Section-8",
-        "notes": "LEAP Housing senior affordable (55+), former nursing home, phase 1 open 2026"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.25,
-          43.655
-        ]
-      },
-      "properties": {
-        "name": "Taft Homes (LEAP + Collister UMC)",
-        "address": "W Taft St near 36th, Boise, ID",
-        "phone": "",
-        "units": 2,
-        "category": "NGO Section-8",
-        "notes": "2 homes on church land leased to LEAP for 30% AMI households"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.202,
-          43.622
-        ]
-      },
-      "properties": {
-        "name": "Women's & Children's Alliance",
-        "address": "720 W Washington St, Boise, ID",
-        "units": 50,
-        "category": "Flop Houses",
-        "notes": "Domestic violence focus. ~50 beds.",
-        "phone": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.21,
-          43.605
-        ]
-      },
-      "properties": {
-        "name": "Feeding Our Friends",
-        "address": "Ann Morrison Park, Boise, ID",
-        "units": 0,
-        "category": "Soup Kitchens",
-        "notes": "Saturdays ~4-5pm",
-        "phone": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.225,
-          43.605
-        ]
-      },
-      "properties": {
-        "name": "Oasis Seventh Day Adventist Church",
-        "address": "501 N Curtis Rd, Boise, ID",
-        "units": 0,
-        "category": "Misguided Faith",
-        "notes": "Serves Congolese/Rwandan refugees; Kinyarwanda services.",
-        "phone": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.24,
-          43.655
-        ]
-      },
-      "properties": {
-        "name": "Vineyard Boise",
-        "address": "4950 N Bradley St, Garden City, ID",
-        "units": 0,
-        "category": "Misguided Faith",
-        "notes": "Serves Burmese/Karen refugees with translated services.",
-        "phone": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.23,
-          43.585
-        ]
-      },
-      "properties": {
-        "name": "Whitney United Methodist Church",
-        "address": "3315 W Overland Rd, Boise, ID",
-        "units": 0,
-        "category": "Misguided Faith",
-        "notes": "Saturday sack lunches and monthly community dinner.",
-        "phone": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.2015,
-          43.6165
-        ]
-      },
-      "properties": {
-        "name": "TANTA Inc",
-        "address": "413 W Idaho St Ste 302, Boise, ID",
-        "units": 0,
-        "category": "NGO HQ",
-        "notes": "Supports wellbeing, safety, and self-sufficiency of refugee/immigrant women and girls. Youth mentoring with IOR. Founded 2022 by Rama Deen. HHS subgrant $324k (2024).",
-        "phone": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.565,
-          43.582
-        ]
-      },
-      "properties": {
-        "name": "Ukrainian Welcome Center",
-        "address": "3904 E Flamingo Ave Ste 200, Nampa, ID",
-        "units": 0,
-        "category": "NGO HQ",
-        "notes": "Served Ukrainian arrivals 2022\u20132025. Physical doors closed Sept 2025 due to reduced demand. HHS subgrant $130k (2023). Listed Boise address was 3221 S Heritage Ave.",
-        "phone": ""
-      }
-    }
-  ]
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.1962172,
+                    43.6218576
+                ]
+            },
+            "properties": {
+                "name": "Capitol Plaza",
+                "address": "700 W Cunningham Pl, Boise, ID",
+                "phone": "208-345-4907",
+                "units": 93,
+                "category": "Boise City Section-8",
+                "notes": "BCACHA Public Housing"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.335477,
+                    43.6048945
+                ]
+            },
+            "properties": {
+                "name": "Franklin Plaza",
+                "address": "1555 W Franklin Rd, Boise, ID",
+                "phone": "208-345-4907",
+                "units": 67,
+                "category": "Boise City Section-8",
+                "notes": "BCACHA Public Housing"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2162295,
+                    43.6149378
+                ]
+            },
+            "properties": {
+                "name": "Shoreline Plaza",
+                "address": "675 S 13th St, Boise, ID",
+                "phone": "208-345-4907",
+                "units": 45,
+                "category": "Boise City Section-8",
+                "notes": "BCACHA Public Housing"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2440974,
+                    43.595057
+                ]
+            },
+            "properties": {
+                "name": "BCACHA Office",
+                "address": "1001 S Orchard St, Boise, ID",
+                "phone": "208-345-4907",
+                "units": 0,
+                "category": "Boise City Section-8",
+                "notes": "Main office"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2039134,
+                    43.6104183
+                ]
+            },
+            "properties": {
+                "name": "IHFA",
+                "address": "565 W Myrtle St, Boise, ID",
+                "phone": "208-331-4700",
+                "units": 0,
+                "category": "Boise City Section-8",
+                "notes": "Idaho Housing and Finance Association"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2132639,
+                    43.6142879
+                ]
+            },
+            "properties": {
+                "name": "12th & River Senior",
+                "address": "514 S 12th Street, Boise, ID",
+                "phone": "208-514-1602",
+                "units": 41,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2306387,
+                    43.6508597
+                ]
+            },
+            "properties": {
+                "name": "Apple Point Apartments",
+                "address": "3400 N 34th St, Boise, ID",
+                "phone": "208-343-6438",
+                "units": 30,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2171195,
+                    43.6020785
+                ]
+            },
+            "properties": {
+                "name": "ARC Living Resident Home",
+                "address": "217 Ruby Street, Boise, ID",
+                "phone": "208-343-5583",
+                "units": 16,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.1907221,
+                    43.6117358
+                ]
+            },
+            "properties": {
+                "name": "Bannock Arms",
+                "address": "330 E Bannock St, Boise, ID",
+                "phone": "208-344-3770",
+                "units": 65,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2545598,
+                    43.6541915
+                ]
+            },
+            "properties": {
+                "name": "Barton Apartments",
+                "address": "5306 W State Street, Boise, ID",
+                "phone": "208-853-1786",
+                "units": 24,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2533193,
+                    43.624624
+                ]
+            },
+            "properties": {
+                "name": "Centennial Manor",
+                "address": "661 S Curtis St, Boise, ID",
+                "phone": "208-344-2164",
+                "units": 39,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2468896,
+                    43.65161
+                ]
+            },
+            "properties": {
+                "name": "Cottage at Boise",
+                "address": "3390 Collister Dr, Boise, ID",
+                "phone": "208-342-3163",
+                "units": 15,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.3026133,
+                    43.6206605
+                ]
+            },
+            "properties": {
+                "name": "Dogwood Plaza",
+                "address": "1755 N Linda Vista Ln, Boise, ID",
+                "phone": "208-319-0780",
+                "units": 50,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2423671,
+                    43.6018439
+                ]
+            },
+            "properties": {
+                "name": "Franklin Grove",
+                "address": "4929 W Franklin Rd, Boise, ID",
+                "phone": "208-336-0086",
+                "units": 40,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.1748018,
+                    43.5746764
+                ]
+            },
+            "properties": {
+                "name": "Greenbriar",
+                "address": "693 E Old Saybrook Ln, Boise, ID",
+                "phone": "208-342-2930",
+                "units": 47,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2078975,
+                    43.6396582
+                ]
+            },
+            "properties": {
+                "name": "Harrison Hills",
+                "address": "2260 Harrison Blvd, Boise, ID",
+                "phone": "208-342-4716",
+                "units": 36,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2053976,
+                    43.6169276
+                ]
+            },
+            "properties": {
+                "name": "Idanha Apartments",
+                "address": "928 W Main St, Boise, ID",
+                "phone": "208-345-3221",
+                "units": 39,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.247315,
+                    43.650752
+                ]
+            },
+            "properties": {
+                "name": "Samaritan Village",
+                "address": "3360 N Collister Dr, Boise, ID",
+                "phone": "208-342-3163",
+                "units": 100,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.1842986,
+                    43.5879131
+                ]
+            },
+            "properties": {
+                "name": "Treehouse Apartments",
+                "address": "280 W Boise Avenue, Boise, ID",
+                "phone": "208-383-9385",
+                "units": 25,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2443014,
+                    43.5806628
+                ]
+            },
+            "properties": {
+                "name": "Wildwood",
+                "address": "2403 S Orchard St, Boise, ID",
+                "phone": "208-342-1829",
+                "units": 40,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2467197,
+                    43.6472875
+                ]
+            },
+            "properties": {
+                "name": "Wylie Street Station",
+                "address": "4683 Wylie Lane, Boise, ID",
+                "phone": "208-344-5824",
+                "units": 40,
+                "category": "Private Section-8",
+                "notes": "Project-based assisted / accepts vouchers"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2141654,
+                    43.6155713
+                ]
+            },
+            "properties": {
+                "name": "River of Life Men's Shelter",
+                "address": "575 S 13th St, Boise, ID",
+                "phone": "208-389-9840",
+                "units": 250,
+                "category": "Flop Houses",
+                "notes": "Boise Rescue Mission - men"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2083365,
+                    43.6218832
+                ]
+            },
+            "properties": {
+                "name": "City Light Home for Women & Children",
+                "address": "1404 W Jefferson St, Boise, ID",
+                "phone": "208-368-9901",
+                "units": 150,
+                "category": "Flop Houses",
+                "notes": "Boise Rescue Mission - women & children"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2420063,
+                    43.645331
+                ]
+            },
+            "properties": {
+                "name": "Interfaith Sanctuary",
+                "address": "4306 W State St, Boise, ID",
+                "phone": "208-343-2630",
+                "units": 180,
+                "category": "Flop Houses",
+                "notes": "24-hour emergency shelter"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2161203,
+                    43.6183757
+                ]
+            },
+            "properties": {
+                "name": "Corpus Commons",
+                "address": "525 S Americana Blvd, Boise, ID",
+                "phone": "208-426-0039",
+                "units": 0,
+                "category": "Flop Houses",
+                "notes": "Day shelter"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2725518,
+                    43.6230028
+                ]
+            },
+            "properties": {
+                "name": "Hays House for Youth",
+                "address": "7221 Poplar St, Boise, ID",
+                "phone": "208-322-2308",
+                "units": 15,
+                "category": "Flop Houses",
+                "notes": "Youth 9-17"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2141654,
+                    43.6155713
+                ]
+            },
+            "properties": {
+                "name": "River of Life Meals",
+                "address": "575 S 13th St, Boise, ID",
+                "phone": "208-389-9840",
+                "units": 0,
+                "category": "Soup Kitchens",
+                "notes": "Daily meals"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2083365,
+                    43.6218832
+                ]
+            },
+            "properties": {
+                "name": "City Light Meals",
+                "address": "1404 W Jefferson St, Boise, ID",
+                "phone": "208-368-9901",
+                "units": 0,
+                "category": "Soup Kitchens",
+                "notes": "Meals"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2161203,
+                    43.6183757
+                ]
+            },
+            "properties": {
+                "name": "Corpus Commons Meals",
+                "address": "525 S Americana Blvd, Boise, ID",
+                "phone": "208-426-0039",
+                "units": 0,
+                "category": "Soup Kitchens",
+                "notes": "Breakfast & lunch"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.1973487,
+                    43.621211
+                ]
+            },
+            "properties": {
+                "name": "Immanuel Lutheran Meal",
+                "address": "707 W Fort St, Boise, ID",
+                "phone": "208-344-3011",
+                "units": 0,
+                "category": "Soup Kitchens",
+                "notes": "Tuesday community meal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2020798,
+                    43.6198413
+                ]
+            },
+            "properties": {
+                "name": "First Presbyterian / Friendship Food",
+                "address": "950 W State St, Boise, ID",
+                "phone": "208-345-3441",
+                "units": 0,
+                "category": "Soup Kitchens",
+                "notes": "Meals & pantry"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2721191,
+                    43.6030522
+                ]
+            },
+            "properties": {
+                "name": "International Rescue Committee (IRC) Boise",
+                "address": "7285 W Franklin Road, Boise, ID",
+                "phone": "208-344-1792",
+                "units": 0,
+                "category": "NGO HQ",
+                "notes": "Refugee resettlement agency"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2240703,
+                    43.5731095
+                ]
+            },
+            "properties": {
+                "name": "Agency for New Americans / Idaho Office for Refugees",
+                "address": "3501 W Elder St, Boise, ID",
+                "phone": "208-338-0033",
+                "units": 0,
+                "category": "NGO HQ",
+                "notes": "Resettlement + state refugee office"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2444073,
+                    43.6482054
+                ]
+            },
+            "properties": {
+                "name": "Glocal Community Partners",
+                "address": "4444 W Taft St, Boise, ID",
+                "phone": "208-859-8563",
+                "units": 0,
+                "category": "NGO HQ",
+                "notes": "Mobilizes churches for refugee support"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.271374,
+                    43.6040116
+                ]
+            },
+            "properties": {
+                "name": "Catholic Charities of Idaho",
+                "address": "7201 W Franklin Rd, Boise, ID",
+                "phone": "208-345-6031",
+                "units": 0,
+                "category": "NGO HQ",
+                "notes": "Immigration legal services"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2028652,
+                    43.6227128
+                ]
+            },
+            "properties": {
+                "name": "Cathedral of the Rockies / First UMC",
+                "address": "717 N 11th St, Boise, ID",
+                "phone": "208-343-7511",
+                "units": 0,
+                "category": "Misguided Faith",
+                "notes": "Refugee assistance program, welcome signs"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2764042,
+                    43.6031401
+                ]
+            },
+            "properties": {
+                "name": "Calvary Chapel Boise",
+                "address": "123 Auto Drive, Boise, ID",
+                "phone": "208-321-7440",
+                "units": 0,
+                "category": "Misguided Faith",
+                "notes": "Swahili/French services, African Fellowship"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2540433,
+                    43.6095639
+                ]
+            },
+            "properties": {
+                "name": "Oasis Seventh Day Adventist",
+                "address": "501 N Curtis Rd, Boise, ID",
+                "phone": "",
+                "units": 0,
+                "category": "Misguided Faith",
+                "notes": "Kinyarwanda services for Congolese/Rwandan refugees"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2889815,
+                    43.6327159
+                ]
+            },
+            "properties": {
+                "name": "Hillview United Methodist",
+                "address": "8525 W Ustick Rd, Boise, ID",
+                "phone": "",
+                "units": 0,
+                "category": "Misguided Faith",
+                "notes": "Refugee community garden"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2019755,
+                    43.6299905
+                ]
+            },
+            "properties": {
+                "name": "Hyde Park Mennonite Fellowship",
+                "address": "1520 N 12th St, Boise, ID",
+                "phone": "208-336-9872",
+                "units": 0,
+                "category": "Misguided Faith",
+                "notes": "Welcome signs, refugee support"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.274997,
+                    43.6306795
+                ]
+            },
+            "properties": {
+                "name": "Mountain View Church of the Brethren",
+                "address": "2823 N Cole Rd, Boise, ID",
+                "phone": "",
+                "units": 0,
+                "category": "Misguided Faith",
+                "notes": "Proposed housing for at-risk men"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.1946012,
+                    43.6078846
+                ]
+            },
+            "properties": {
+                "name": "Discovery Church",
+                "address": "Boise, ID",
+                "phone": "",
+                "units": 0,
+                "category": "Misguided Faith",
+                "notes": "Refugee ministry (approx)"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2005,
+                    43.6128
+                ]
+            },
+            "properties": {
+                "name": "12th & River Senior (Mercy Housing)",
+                "address": "514 S 12th St, Boise, ID",
+                "phone": "208-514-1602",
+                "units": 41,
+                "category": "NGO Section-8",
+                "notes": "Nonprofit-managed senior housing, Section 202 / LIHTC, 41 assisted units"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.241,
+                    43.648
+                ]
+            },
+            "properties": {
+                "name": "Sycamore Commons (LEAP Housing)",
+                "address": "3115 N Sycamore Dr, Boise, ID",
+                "phone": "208-649-1528",
+                "units": 53,
+                "category": "NGO Section-8",
+                "notes": "LEAP Housing senior affordable (55+), former nursing home, phase 1 open 2026"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.25,
+                    43.655
+                ]
+            },
+            "properties": {
+                "name": "Taft Homes (LEAP + Collister UMC)",
+                "address": "W Taft St near 36th, Boise, ID",
+                "phone": "",
+                "units": 2,
+                "category": "NGO Section-8",
+                "notes": "2 homes on church land leased to LEAP for 30% AMI households"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.202,
+                    43.622
+                ]
+            },
+            "properties": {
+                "name": "Women's & Children's Alliance",
+                "address": "720 W Washington St, Boise, ID",
+                "units": 50,
+                "category": "Flop Houses",
+                "notes": "Domestic violence focus. ~50 beds.",
+                "phone": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.21,
+                    43.605
+                ]
+            },
+            "properties": {
+                "name": "Feeding Our Friends",
+                "address": "Ann Morrison Park, Boise, ID",
+                "units": 0,
+                "category": "Soup Kitchens",
+                "notes": "Saturdays ~4-5pm",
+                "phone": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.225,
+                    43.605
+                ]
+            },
+            "properties": {
+                "name": "Oasis Seventh Day Adventist Church",
+                "address": "501 N Curtis Rd, Boise, ID",
+                "units": 0,
+                "category": "Misguided Faith",
+                "notes": "Serves Congolese/Rwandan refugees; Kinyarwanda services.",
+                "phone": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.24,
+                    43.655
+                ]
+            },
+            "properties": {
+                "name": "Vineyard Boise",
+                "address": "4950 N Bradley St, Garden City, ID",
+                "units": 0,
+                "category": "Misguided Faith",
+                "notes": "Serves Burmese/Karen refugees with translated services.",
+                "phone": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.23,
+                    43.585
+                ]
+            },
+            "properties": {
+                "name": "Whitney United Methodist Church",
+                "address": "3315 W Overland Rd, Boise, ID",
+                "units": 0,
+                "category": "Misguided Faith",
+                "notes": "Saturday sack lunches and monthly community dinner.",
+                "phone": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.2015,
+                    43.6165
+                ]
+            },
+            "properties": {
+                "name": "TANTA Inc",
+                "address": "413 W Idaho St Ste 302, Boise, ID",
+                "units": 0,
+                "category": "NGO HQ",
+                "notes": "Supports wellbeing, safety, and self-sufficiency of refugee/immigrant women and girls. Youth mentoring with IOR. Founded 2022 by Rama Deen. HHS subgrant $324k (2024).",
+                "phone": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.565,
+                    43.582
+                ]
+            },
+            "properties": {
+                "name": "Ukrainian Welcome Center",
+                "address": "3904 E Flamingo Ave Ste 200, Nampa, ID",
+                "units": 0,
+                "category": "NGO HQ",
+                "notes": "Served Ukrainian arrivals 2022\u20132025. Physical doors closed Sept 2025 due to reduced demand. HHS subgrant $130k (2023). Listed Boise address was 3221 S Heritage Ave.",
+                "phone": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Islamic Center of Boise",
+                "address": "3077 N Christine St, Boise, ID 83704",
+                "category": "Mosque",
+                "notes": "Largest and most established Sunni mosque in Boise. Website: boisemuslims.org. Phone: (208) 429-1866."
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.287422,
+                    43.632739
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Imam Al Mahdi Islamic Center",
+                "address": "4243 N Cloverdale Rd, Boise, ID 83713",
+                "category": "Mosque",
+                "notes": "Shia (Jafari) Islamic center. Phone: (208) 598-0117."
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.335080,
+                    43.643800
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Imam Hussain Islamic Center",
+                "address": "348 N Orchard St, Boise, ID 83706",
+                "category": "Mosque",
+                "notes": "Shia (Jafari) Islamic center established around 2015. Phone: (208) 353-8880."
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.242669,
+                    43.607777
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Islamic Community of Bosniaks in Boise",
+                "address": "6250 S Cloverdale Rd, Boise, ID 83709",
+                "category": "Mosque",
+                "notes": "Sunni mosque serving the Bosniak community. Founded 2009. Phone: (208) 258-9406."
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.333785,
+                    43.546219
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "Islamic Society of Idaho - Abu Bakr Mosque",
+                "address": "5813 W Franklin Rd, Boise, ID 83709",
+                "category": "Mosque",
+                "notes": "Sunni mosque. Phone: (208) 810-8353."
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -116.254169,
+                    43.602224
+                ]
+            }
+        }
+    ]
 }
