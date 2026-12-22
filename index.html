@@ -159,7 +159,7 @@
         { name: "Shelters", group: "Services", color: "#fb8c00", countBy: "units" },
         { name: "Meal Programs", group: "Services", color: "#8e24aa", countBy: "count" },
         { name: "Refugee & Immigrant Services", group: "Services", color: "#008000", countBy: "count" },
-        { name: "Churches", group: "Places of Worship", color: "#454B1B", countBy: "count" },
+        { name: "Churches", label: "Misguided Faith", group: "Places of Worship", color: "#454B1B", countBy: "count" },
         { name: "Mosques", group: "Places of Worship", color: "#1e88e5", countBy: "count" },
       ];
       const catByName = Object.fromEntries(CATEGORIES.map((c) => [c.name, c]));
@@ -255,7 +255,7 @@
       const groupedOverlays = {};
       CATEGORIES.forEach((c) => {
         groupedOverlays[c.group] = groupedOverlays[c.group] || {};
-        groupedOverlays[c.group][c.name] = catLayers[c.name];
+        groupedOverlays[c.group][c.label || c.name] = catLayers[c.name];
       });
       groupedOverlays["Crime (Ada County, latest 500)"] = { ...crimeLayers };
 
@@ -301,7 +301,7 @@
               L.marker(latlng, { icon: makeIcon(cat.color, units) }),
           });
           lyr.bindPopup(
-            `<b>${esc(p.name)}</b><br><i>${esc(p.category)}</i><br>${esc(p.address)}${unitsTxt}${phone}<br>${esc(p.notes)}`,
+            `<b>${esc(p.name)}</b><br><i>${esc(cat.label || cat.name)}</i><br>${esc(p.address)}${unitsTxt}${phone}<br>${esc(p.notes)}`,
           );
           catLayers[cat.name].addLayer(lyr);
           markerByName[p.name] = lyr;
@@ -310,7 +310,7 @@
         // Legend
         let legend = CATEGORIES.map((c) => {
           const items = byCat[c.name] || [];
-          return `<span class="legend-dot" style="background:${c.color}"></span> ${esc(c.name)} (${totalLabel(c, items)})`;
+          return `<span class="legend-dot" style="background:${c.color}"></span> ${esc(c.label || c.name)} (${totalLabel(c, items)})`;
         }).join("<br>");
         legend += `<br><span class="legend-dot" style="background:rgba(200,0,0,0.5)"></span> Violent ·
           <span class="legend-dot" style="background:rgba(255,140,0,0.5)"></span> Property ·
@@ -327,8 +327,7 @@
 
           const header = document.createElement("div");
           header.className = "group-header";
-          header.textContent = `${cat.name} (${totalLabel(cat, items)})`;
-
+          header.textContent = `${cat.label || cat.name} (${totalLabel(cat, items)})`;
           const itemsDiv = document.createElement("div");
           itemsDiv.className = "group-items";
           if (first) {
